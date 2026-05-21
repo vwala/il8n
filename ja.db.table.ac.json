@@ -1,8 +1,8 @@
 {
-  "Code": "コード",
-  "days": "日々",
+  "Code": "クーポンコード",
+  "days": "日",
   "Expires in": "有効期限",
-  "Link": "リンク",
+  "Link": "紹介リンク",
   "Policy": "ポリシー",
-  "Status": "状態"
+  "Status": "ステータス"
 }

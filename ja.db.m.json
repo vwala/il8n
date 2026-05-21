@@ -1,14 +1,14 @@
 {
-  "Actions": "行動",
+  "Actions": "操作",
   "Cancel": "キャンセル",
   "Filter": "フィルター",
-  "Filter data": "データをフィルタリングする",
-  "Filter mentions by social media channel": "ソーシャルメディアチャネルごとにメンションをフィルタリングする",
-  "Mention date": "記載日",
-  "mentions": "言及",
-  "Mentions": "言及",
-  "No matches found": "一致するものが見つかりませんでした",
-  "selected": "選択された",
-  "Social media channel": "ソーシャルメディアチャンネル",
-  "This page summarises the mentions created by your XXs": "このページには、XX が作成したメンションがまとめられています"
+  "Filter data": "データを絞り込む",
+  "Filter mentions by social media channel": "SNSチャネルでメンションを絞り込む",
+  "Mention date": "メンション日",
+  "mentions": "件のメンション",
+  "Mentions": "メンション",
+  "No matches found": "該当する結果はありません",
+  "selected": "件を選択中",
+  "Social media channel": "SNSチャネル",
+  "This page summarises the mentions created by your XXs": "{0}が投稿したメンションをまとめて表示しています"
 }

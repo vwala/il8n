@@ -1,10 +1,10 @@
 {
   "Date": "日付",
-  "Direct": "直接",
+  "Direct": "ダイレクト",
   "IP": "IP",
-  "Location": "ロケーション",
+  "Location": "所在地",
   "Order": "注文",
-  "Source": "ソース",
-  "Unknown": "道の",
+  "Source": "流入元",
+  "Unknown": "不明",
   "URL": "URL"
 }
