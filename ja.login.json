@@ -1,8 +1,8 @@
 {
-  "Email": "Eメール",
+  "Email": "メールアドレス",
   "Forgot your password?": "パスワードをお忘れですか？",
   "Login": "ログイン",
   "Password": "パスワード",
-  "Reset password": "パスワードを再設定する",
-  "Your new password has been sent to your email": "新しいパスワードがあなたのEメールに送信されました"
+  "Reset password": "パスワードをリセット",
+  "Your new password has been sent to your email": "新しいパスワードをメールで送信しました"
 }
